@@ -1,0 +1,921 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello","hi","hey","hii","hola","good morning","good afternoon","good evening",
+        "howdy","yo","hi bot","hello chatbot","hey assistant","greetings","what's up"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! What would you like to know?",
+        "Welcome! Feel free to ask me any technical question.",
+        "Hello! I'm ready to help."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye","goodbye","see you","exit","quit","see you later","catch you later",
+        "have a nice day","talk later"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day.",
+        "See you again!",
+        "Take care!",
+        "It was nice talking with you."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks","thank you","thanks a lot","thank you so much","appreciate it",
+        "great thanks","awesome thanks"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!",
+        "Glad I could help."
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": [
+        "help","what can you do","how can you help","features","commands",
+        "what do you know","assist me"
+      ],
+      "responses": [
+        "I can answer questions about programming, AI, cloud computing, databases, networking, web development and more.",
+        "Ask me about Python, Java, AWS, AI, SQL, HTML, CSS, JavaScript, Flask and many more topics."
+      ]
+    },
+
+    {
+      "tag": "creator",
+      "patterns": [
+        "who created you","who made you","your developer","developer","creator",
+        "who built you"
+      ],
+      "responses": [
+        "I was developed as a Python NLP chatbot project.",
+        "I am an educational chatbot created using Python and Flask."
+      ]
+    },
+
+    {
+      "tag": "project",
+      "patterns": [
+        "what project is this","about project","project","tell me about this project",
+        "describe this chatbot"
+      ],
+      "responses": [
+        "This is a Python-based chatbot that uses NLP preprocessing and rule-based intent recognition to answer user queries.",
+        "The chatbot processes user input, identifies the closest intent and generates an appropriate response."
+      ]
+    },
+
+    {
+      "tag": "python",
+      "patterns": [
+        "python","what is python","tell me about python","python language",
+        "python uses","applications of python","advantages of python",
+        "why python","python programming"
+      ],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its simplicity and readability.",
+        "Python is widely used in AI, machine learning, web development, automation, cybersecurity and data science.",
+        "Python supports object-oriented, procedural and functional programming."
+      ]
+    },
+
+    {
+      "tag": "java",
+      "patterns": [
+        "java","what is java","tell me about java","java language",
+        "advantages of java","java uses","java programming"
+      ],
+      "responses": [
+        "Java is an object-oriented programming language designed to be platform independent using the JVM.",
+        "Java is commonly used for enterprise applications, Android development and backend systems."
+      ]
+    },
+
+    {
+      "tag": "c_language",
+      "patterns": [
+        "c","c language","what is c","tell me about c","c programming"
+      ],
+      "responses": [
+        "C is a procedural programming language widely used for system programming and embedded systems.",
+        "C provides low-level memory access and high execution speed."
+      ]
+    },
+
+    {
+      "tag": "cpp",
+      "patterns": [
+        "c++","cpp","what is c++","tell me about c++","c plus plus"
+      ],
+      "responses": [
+        "C++ extends C by adding object-oriented programming features.",
+        "C++ is commonly used for game development, operating systems and high-performance software."
+      ]
+    },
+
+    {
+      "tag": "html",
+      "patterns": [
+        "html","what is html","html language","hypertext markup language"
+      ],
+      "responses": [
+        "HTML is the standard markup language used to structure web pages.",
+        "HTML defines headings, paragraphs, images, forms and other webpage elements."
+      ]
+    },
+
+    {
+      "tag": "css",
+      "patterns": [
+        "css","what is css","cascading style sheets","css language"
+      ],
+      "responses": [
+        "CSS is used to style HTML pages.",
+        "CSS controls layout, colors, fonts, spacing and responsiveness."
+      ]
+    },
+
+    {
+      "tag": "javascript",
+      "patterns": [
+        "javascript","js","what is javascript","tell me about javascript",
+        "javascript language"
+      ],
+      "responses": [
+        "JavaScript makes web pages interactive.",
+        "JavaScript runs in browsers and is also used on servers with Node.js."
+      ]
+    },
+
+    {
+      "tag": "flask",
+      "patterns": [
+        "flask","what is flask","python flask","flask framework"
+      ],
+      "responses": [
+        "Flask is a lightweight Python web framework.",
+        "Flask is commonly used for REST APIs and web applications."
+      ]
+    },
+
+    {
+      "tag": "django",
+      "patterns": [
+        "django","what is django","django framework"
+      ],
+      "responses": [
+        "Django is a high-level Python web framework that follows the MVT architecture.",
+        "Django provides authentication, ORM, admin panel and many built-in features."
+      ]
+    },
+
+    {
+      "tag": "sql",
+      "patterns": [
+        "sql","what is sql","structured query language","sql language"
+      ],
+      "responses": [
+        "SQL is the language used to manage relational databases.",
+        "SQL is used to create, retrieve, update and delete data."
+      ]
+    },
+
+    {
+      "tag": "dbms",
+      "patterns": [
+        "dbms","what is dbms","database management system"
+      ],
+      "responses": [
+        "A DBMS is software used to store, retrieve and manage data efficiently.",
+        "Examples include MySQL, PostgreSQL, Oracle and SQLite."
+      ]
+    },
+
+    {
+      "tag": "mysql",
+      "patterns": [
+        "mysql","what is mysql"
+      ],
+      "responses": [
+        "MySQL is an open-source relational database management system.",
+        "MySQL is widely used for web applications."
+      ]
+    },
+
+    {
+      "tag": "sqlite",
+      "patterns": [
+        "sqlite","what is sqlite"
+      ],
+      "responses": [
+        "SQLite is a lightweight database stored in a single file.",
+        "SQLite is perfect for desktop applications and small projects."
+      ]
+    },
+
+    {
+      "tag": "json",
+      "patterns": [
+        "json","what is json","javascript object notation"
+      ],
+      "responses": [
+        "JSON is a lightweight data exchange format.",
+        "JSON stores information as key-value pairs and is widely used in APIs."
+      ]
+    }
+    ,
+{
+  "tag": "artificial_intelligence",
+  "patterns": [
+    "what is ai","artificial intelligence","define ai","ai","tell me about ai",
+    "applications of ai","uses of ai","advantages of ai"
+  ],
+  "responses": [
+    "Artificial Intelligence enables computers to perform tasks that normally require human intelligence.",
+    "AI is used in healthcare, finance, robotics, autonomous vehicles, recommendation systems and chatbots."
+  ]
+},
+
+{
+  "tag": "machine_learning",
+  "patterns": [
+    "machine learning","ml","what is machine learning","define ml",
+    "tell me about machine learning","uses of ml","applications of ml"
+  ],
+  "responses": [
+    "Machine Learning is a branch of AI where systems learn patterns from data instead of being explicitly programmed.",
+    "Machine Learning is widely used in fraud detection, recommendation systems, medical diagnosis and prediction."
+  ]
+},
+
+{
+  "tag": "deep_learning",
+  "patterns": [
+    "deep learning","dl","what is deep learning","define deep learning",
+    "neural network","deep neural network"
+  ],
+  "responses": [
+    "Deep Learning is a subset of Machine Learning that uses multi-layer neural networks.",
+    "Deep Learning is commonly used in image recognition, speech recognition and language processing."
+  ]
+},
+
+{
+  "tag": "nlp",
+  "patterns": [
+    "nlp","natural language processing","what is nlp",
+    "define natural language processing","text processing"
+  ],
+  "responses": [
+    "Natural Language Processing enables computers to understand, process and generate human language.",
+    "NLP is used in chatbots, translators, sentiment analysis and voice assistants."
+  ]
+},
+
+{
+  "tag": "llm",
+  "patterns": [
+    "llm","large language model","what is llm",
+    "language model","foundation model"
+  ],
+  "responses": [
+    "A Large Language Model is trained on massive text datasets to understand and generate natural language.",
+    "LLMs power AI assistants, chatbots, summarization and question-answering systems."
+  ]
+},
+
+{
+  "tag": "rag",
+  "patterns": [
+    "rag","retrieval augmented generation","what is rag",
+    "define rag","rag architecture"
+  ],
+  "responses": [
+    "Retrieval-Augmented Generation combines a language model with external knowledge retrieval.",
+    "RAG retrieves relevant information before generating a response, improving accuracy."
+  ]
+},
+
+{
+  "tag": "chatgpt",
+  "patterns": [
+    "chatgpt","what is chatgpt","openai chatbot","gpt"
+  ],
+  "responses": [
+    "ChatGPT is a conversational AI model based on Large Language Models.",
+    "ChatGPT can answer questions, write code, summarize text and assist with many tasks."
+  ]
+},
+
+{
+  "tag": "computer_vision",
+  "patterns": [
+    "computer vision","vision","image processing",
+    "what is computer vision"
+  ],
+  "responses": [
+    "Computer Vision enables computers to interpret and analyze images and videos.",
+    "It is used in facial recognition, medical imaging, autonomous vehicles and surveillance."
+  ]
+},
+
+{
+  "tag": "data_science",
+  "patterns": [
+    "data science","what is data science","define data science"
+  ],
+  "responses": [
+    "Data Science combines statistics, programming and machine learning to extract insights from data.",
+    "Data Science helps organizations make data-driven decisions."
+  ]
+},
+
+{
+  "tag": "neural_network",
+  "patterns": [
+    "neural network","what is neural network","ann",
+    "artificial neural network"
+  ],
+  "responses": [
+    "A Neural Network is a computational model inspired by the human brain.",
+    "Neural Networks learn complex patterns from large datasets."
+  ]
+},
+
+{
+  "tag": "tensorflow",
+  "patterns": [
+    "tensorflow","what is tensorflow"
+  ],
+  "responses": [
+    "TensorFlow is an open-source deep learning framework developed by Google.",
+    "TensorFlow is used for training and deploying machine learning models."
+  ]
+},
+
+{
+  "tag": "pytorch",
+  "patterns": [
+    "pytorch","what is pytorch"
+  ],
+  "responses": [
+    "PyTorch is an open-source deep learning framework developed by Meta.",
+    "PyTorch is popular for research because of its dynamic computation graph."
+  ]
+},
+
+{
+  "tag": "scikit",
+  "patterns": [
+    "scikit learn","sklearn","what is scikit learn"
+  ],
+  "responses": [
+    "Scikit-learn is a Python library for Machine Learning.",
+    "It provides algorithms for classification, regression, clustering and preprocessing."
+  ]
+},
+
+{
+  "tag": "pandas",
+  "patterns": [
+    "pandas","what is pandas"
+  ],
+  "responses": [
+    "Pandas is a Python library for data manipulation and analysis.",
+    "Pandas provides DataFrame and Series data structures."
+  ]
+},
+
+{
+  "tag": "numpy",
+  "patterns": [
+    "numpy","what is numpy"
+  ],
+  "responses": [
+    "NumPy is a Python library for numerical computing.",
+    "NumPy provides fast multidimensional arrays and mathematical functions."
+  ]
+},
+
+{
+  "tag": "matplotlib",
+  "patterns": [
+    "matplotlib","what is matplotlib","plotting library"
+  ],
+  "responses": [
+    "Matplotlib is a Python library used for data visualization.",
+    "It can create line charts, bar graphs, scatter plots and histograms."
+  ]
+}
+,
+{
+  "tag": "cloud_computing",
+  "patterns": [
+    "cloud","cloud computing","what is cloud computing","define cloud","tell me about cloud"
+  ],
+  "responses": [
+    "Cloud Computing is the delivery of computing services such as servers, storage, databases and networking over the Internet.",
+    "Cloud Computing allows users to access IT resources on demand while paying only for what they use."
+  ]
+},
+
+{
+  "tag": "aws",
+  "patterns": [
+    "aws","amazon web services","what is aws","tell me about aws"
+  ],
+  "responses": [
+    "Amazon Web Services (AWS) is the world's leading cloud computing platform offering over 200 cloud services.",
+    "AWS provides services for computing, storage, networking, AI, databases, security and analytics."
+  ]
+},
+
+{
+  "tag": "azure",
+  "patterns": [
+    "azure","microsoft azure","what is azure"
+  ],
+  "responses": [
+    "Microsoft Azure is a cloud platform offering virtual machines, databases, AI services and storage solutions."
+  ]
+},
+
+{
+  "tag": "gcp",
+  "patterns": [
+    "gcp","google cloud","google cloud platform"
+  ],
+  "responses": [
+    "Google Cloud Platform provides cloud services such as Compute Engine, Cloud Storage, BigQuery and Vertex AI."
+  ]
+},
+
+{
+  "tag": "ec2",
+  "patterns": [
+    "ec2","amazon ec2","what is ec2","elastic compute cloud"
+  ],
+  "responses": [
+    "Amazon EC2 provides scalable virtual servers in the cloud.",
+    "EC2 allows users to launch Linux or Windows virtual machines within minutes."
+  ]
+},
+
+{
+  "tag": "s3",
+  "patterns": [
+    "s3","amazon s3","simple storage service","what is s3"
+  ],
+  "responses": [
+    "Amazon S3 is an object storage service used to store files securely with high durability.",
+    "S3 is commonly used for backups, static websites and application storage."
+  ]
+},
+
+{
+  "tag": "lambda",
+  "patterns": [
+    "lambda","aws lambda","what is lambda","serverless"
+  ],
+  "responses": [
+    "AWS Lambda is a serverless computing service that executes code without managing servers.",
+    "Lambda automatically scales based on incoming requests."
+  ]
+},
+
+{
+  "tag": "iam",
+  "patterns": [
+    "iam","identity and access management","what is iam"
+  ],
+  "responses": [
+    "AWS IAM controls authentication and authorization for AWS resources.",
+    "IAM allows administrators to create users, groups, roles and permissions."
+  ]
+},
+
+{
+  "tag": "rds",
+  "patterns": [
+    "rds","amazon rds","relational database service"
+  ],
+  "responses": [
+    "Amazon RDS is a managed relational database service supporting MySQL, PostgreSQL, SQL Server and more.",
+    "RDS automates backups, updates and database maintenance."
+  ]
+},
+
+{
+  "tag": "dynamodb",
+  "patterns": [
+    "dynamodb","amazon dynamodb","what is dynamodb"
+  ],
+  "responses": [
+    "Amazon DynamoDB is a fully managed NoSQL database service with high performance and automatic scaling."
+  ]
+},
+
+{
+  "tag": "cloudwatch",
+  "patterns": [
+    "cloudwatch","amazon cloudwatch"
+  ],
+  "responses": [
+    "Amazon CloudWatch monitors AWS resources and applications using logs, metrics and alarms."
+  ]
+},
+
+{
+  "tag": "api_gateway",
+  "patterns": [
+    "api gateway","amazon api gateway","what is api gateway"
+  ],
+  "responses": [
+    "Amazon API Gateway helps developers create, publish and manage secure REST and HTTP APIs."
+  ]
+},
+
+{
+  "tag": "vpc",
+  "patterns": [
+    "vpc","virtual private cloud","amazon vpc"
+  ],
+  "responses": [
+    "Amazon VPC allows users to create isolated virtual networks inside AWS.",
+    "A VPC provides complete control over IP addresses, routing and security."
+  ]
+},
+
+{
+  "tag": "elastic_beanstalk",
+  "patterns": [
+    "beanstalk","elastic beanstalk","what is elastic beanstalk"
+  ],
+  "responses": [
+    "AWS Elastic Beanstalk automatically deploys and manages web applications."
+  ]
+},
+
+{
+  "tag": "ecs",
+  "patterns": [
+    "ecs","elastic container service","amazon ecs"
+  ],
+  "responses": [
+    "Amazon ECS is a managed container orchestration service for Docker containers."
+  ]
+},
+
+{
+  "tag": "eks",
+  "patterns": [
+    "eks","elastic kubernetes service","amazon eks"
+  ],
+  "responses": [
+    "Amazon EKS is a managed Kubernetes service for deploying containerized applications."
+  ]
+},
+
+{
+  "tag": "docker",
+  "patterns": [
+    "docker","what is docker","containerization"
+  ],
+  "responses": [
+    "Docker is a containerization platform used to package applications with all required dependencies.",
+    "Containers ensure applications run consistently across different environments."
+  ]
+},
+
+{
+  "tag": "kubernetes",
+  "patterns": [
+    "kubernetes","k8s","what is kubernetes"
+  ],
+  "responses": [
+    "Kubernetes is an open-source platform for automating deployment, scaling and management of containerized applications."
+  ]
+},
+
+{
+  "tag": "cloud_security",
+  "patterns": [
+    "cloud security","security in cloud","cloud protection"
+  ],
+  "responses": [
+    "Cloud security protects cloud resources using encryption, IAM, firewalls, monitoring and access control."
+  ]
+},
+
+{
+  "tag": "benefits_cloud",
+  "patterns": [
+    "advantages of cloud","benefits of cloud","why cloud computing"
+  ],
+  "responses": [
+    "Cloud Computing offers scalability, flexibility, cost efficiency, global availability, high reliability and automatic updates."
+  ]
+}
+,
+{
+  "tag": "git",
+  "patterns": [
+    "git","what is git","version control","git tool"
+  ],
+  "responses": [
+    "Git is a distributed version control system used to track changes in source code.",
+    "Git helps developers collaborate, manage versions and maintain project history."
+  ]
+},
+
+{
+  "tag": "github",
+  "patterns": [
+    "github","what is github","github repository","repository"
+  ],
+  "responses": [
+    "GitHub is a cloud-based platform used to host Git repositories and collaborate on software projects.",
+    "GitHub provides features like pull requests, issues, actions and project management."
+  ]
+},
+
+{
+  "tag": "commit",
+  "patterns": [
+    "git commit","what is commit","commit"
+  ],
+  "responses": [
+    "A Git commit records a snapshot of changes in your project.",
+    "Each commit has a unique ID and helps track project history."
+  ]
+},
+
+{
+  "tag": "branch",
+  "patterns": [
+    "git branch","branch","what is branch"
+  ],
+  "responses": [
+    "A Git branch allows developers to work on new features without affecting the main codebase.",
+    "Branches make collaboration and experimentation easier."
+  ]
+},
+
+{
+  "tag": "merge",
+  "patterns": [
+    "merge","git merge","what is merge"
+  ],
+  "responses": [
+    "Git merge combines changes from one branch into another.",
+    "Merge is commonly used after completing a feature branch."
+  ]
+},
+
+{
+  "tag": "linux",
+  "patterns": [
+    "linux","what is linux","linux operating system"
+  ],
+  "responses": [
+    "Linux is a free and open-source operating system widely used for servers, cloud computing and development.",
+    "Popular Linux distributions include Ubuntu, Fedora and Debian."
+  ]
+},
+
+{
+  "tag": "ubuntu",
+  "patterns": [
+    "ubuntu","what is ubuntu"
+  ],
+  "responses": [
+    "Ubuntu is one of the most popular Linux distributions developed by Canonical.",
+    "Ubuntu is beginner-friendly and widely used in cloud environments."
+  ]
+},
+
+{
+  "tag": "shell",
+  "patterns": [
+    "shell","bash","terminal","command line"
+  ],
+  "responses": [
+    "A shell is a command-line interface used to interact with an operating system.",
+    "Bash is one of the most popular Linux shells."
+  ]
+},
+
+{
+  "tag": "oop",
+  "patterns": [
+    "oop","object oriented programming","what is oop"
+  ],
+  "responses": [
+    "Object-Oriented Programming organizes software using objects and classes.",
+    "The four pillars of OOP are Encapsulation, Inheritance, Polymorphism and Abstraction."
+  ]
+},
+
+{
+  "tag": "class",
+  "patterns": [
+    "class","what is class in programming"
+  ],
+  "responses": [
+    "A class is a blueprint for creating objects.",
+    "Classes contain attributes and methods."
+  ]
+},
+
+{
+  "tag": "object",
+  "patterns": [
+    "object","what is object"
+  ],
+  "responses": [
+    "An object is an instance of a class.",
+    "Objects contain data and methods that operate on the data."
+  ]
+},
+
+{
+  "tag": "data_structure",
+  "patterns": [
+    "data structure","data structures","what is data structure"
+  ],
+  "responses": [
+    "A data structure is a way of organizing and storing data efficiently.",
+    "Examples include arrays, linked lists, stacks, queues, trees and graphs."
+  ]
+},
+
+{
+  "tag": "algorithm",
+  "patterns": [
+    "algorithm","what is algorithm","define algorithm"
+  ],
+  "responses": [
+    "An algorithm is a step-by-step procedure used to solve a problem.",
+    "Algorithms are designed to be efficient and produce correct results."
+  ]
+},
+
+{
+  "tag": "array",
+  "patterns": [
+    "array","what is array"
+  ],
+  "responses": [
+    "An array stores multiple values of the same type in contiguous memory locations.",
+    "Arrays allow fast access using indexes."
+  ]
+},
+
+{
+  "tag": "stack",
+  "patterns": [
+    "stack","what is stack"
+  ],
+  "responses": [
+    "A stack follows the Last In First Out (LIFO) principle.",
+    "Push and Pop are the primary stack operations."
+  ]
+},
+
+{
+  "tag": "queue",
+  "patterns": [
+    "queue","what is queue"
+  ],
+  "responses": [
+    "A queue follows the First In First Out (FIFO) principle.",
+    "Enqueue and Dequeue are the main queue operations."
+  ]
+},
+
+{
+  "tag": "linkedlist",
+  "patterns": [
+    "linked list","what is linked list"
+  ],
+  "responses": [
+    "A linked list is a linear data structure where each node points to the next node.",
+    "Linked lists allow efficient insertions and deletions."
+  ]
+},
+
+{
+  "tag": "operating_system",
+  "patterns": [
+    "operating system","os","what is operating system"
+  ],
+  "responses": [
+    "An Operating System manages computer hardware and software resources.",
+    "Examples include Windows, Linux and macOS."
+  ]
+},
+
+{
+  "tag": "network",
+  "patterns": [
+    "computer network","network","what is networking"
+  ],
+  "responses": [
+    "A computer network connects devices to share resources and exchange data.",
+    "Networks can be LAN, MAN or WAN."
+  ]
+},
+
+{
+  "tag": "ip",
+  "patterns": [
+    "ip address","what is ip","internet protocol"
+  ],
+  "responses": [
+    "An IP address uniquely identifies a device on a network.",
+    "IPv4 and IPv6 are the two main IP versions."
+  ]
+},
+
+{
+  "tag": "dns",
+  "patterns": [
+    "dns","domain name system","what is dns"
+  ],
+  "responses": [
+    "DNS translates domain names like google.com into IP addresses.",
+    "DNS makes websites easier to access without remembering IP addresses."
+  ]
+},
+
+{
+  "tag": "http",
+  "patterns": [
+    "http","https","difference between http and https"
+  ],
+  "responses": [
+    "HTTP transfers web pages, while HTTPS adds SSL/TLS encryption for secure communication.",
+    "HTTPS is recommended for all modern websites."
+  ]
+},
+
+{
+  "tag": "cybersecurity",
+  "patterns": [
+    "cybersecurity","what is cybersecurity","cyber security"
+  ],
+  "responses": [
+    "Cybersecurity protects computer systems, networks and data from digital attacks.",
+    "It includes firewalls, encryption, authentication and intrusion detection."
+  ]
+},
+
+{
+  "tag": "firewall",
+  "patterns": [
+    "firewall","what is firewall"
+  ],
+  "responses": [
+    "A firewall monitors and filters incoming and outgoing network traffic.",
+    "Firewalls help prevent unauthorized access."
+  ]
+},
+
+{
+  "tag": "encryption",
+  "patterns": [
+    "encryption","what is encryption"
+  ],
+  "responses": [
+    "Encryption converts readable data into unreadable ciphertext to protect sensitive information.",
+    "Only authorized users with the correct key can decrypt the data."
+  ]
+},
+
+{
+  "tag": "vpn",
+  "patterns": [
+    "vpn","virtual private network","what is vpn"
+  ],
+  "responses": [
+    "A VPN creates an encrypted connection over the internet to improve privacy and security.",
+    "VPNs are commonly used for secure remote access."
+  ]
+}
+
+  ]
+}
